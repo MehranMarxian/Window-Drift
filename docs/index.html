@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Window Drift gently moves open windows when your Windows desktop is idle.">
+  <meta name="theme-color" content="#080808">
+  <title>Window Drift</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Window Drift home">WD</a>
+    <nav aria-label="Primary navigation">
+      <a href="#features">Features</a>
+      <a href="#safety">Safety</a>
+      <a class="repo-link" href="https://github.com/mehranmarxian/Window-Drift">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A screensaver for the windows themselves</p>
+        <h1>Window<br><span>Drift</span></h1>
+        <p class="subtitle">
+          Window Drift turns an idle Windows desktop into a living kinetic
+          composition by gently moving open windows across the screen.
+        </p>
+        <div class="actions">
+          <a class="button button-primary release-link" href="https://github.com/mehranmarxian/Window-Drift/releases/latest">
+            Download latest
+          </a>
+          <a class="button button-secondary repo-link" href="https://github.com/mehranmarxian/Window-Drift">
+            View on GitHub
+          </a>
+        </div>
+        <p class="platform-note">Windows 10/11 &middot; Local only &middot; Open source &middot; v1.02</p>
+      </div>
+
+      <div class="demo-wrap" aria-label="Animated illustration of drifting desktop windows">
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+        <div class="desktop" id="desktop-demo">
+          <div class="desktop-bar">
+            <span class="desktop-mark">idle composition</span>
+            <span class="status"><i></i> drifting</span>
+          </div>
+          <div class="demo-window window-one" data-speed="0.7">
+            <div class="window-chrome"><i></i><i></i><i></i></div>
+            <div class="window-content lines">
+              <b></b><span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="demo-window window-two" data-speed="0.55">
+            <div class="window-chrome"><i></i><i></i><i></i></div>
+            <div class="window-content artwork">
+              <span></span>
+            </div>
+          </div>
+          <div class="demo-window window-three" data-speed="0.8">
+            <div class="window-chrome"><i></i><i></i><i></i></div>
+            <div class="window-content grid">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="taskbar">
+            <i></i><i></i><i></i>
+            <time>12:00</time>
+          </div>
+        </div>
+        <p class="demo-caption">A browser-made simulation. The real app moves native Windows windows.</p>
+      </div>
+    </section>
+
+    <section class="manifesto">
+      <p>Step away.</p>
+      <p>Your desktop exhales.</p>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading">
+        <p class="eyebrow">Quietly capable</p>
+        <h2>Motion with restraint.</h2>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <span>01</span>
+          <h3>Idle aware</h3>
+          <p>Movement begins only after your chosen delay and stops the moment you return.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Monitor aware</h3>
+          <p>Windows bounce inside each monitor's work area, leaving the taskbar untouched.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Your tempo</h3>
+          <p>Choose slow drift, clean bounce, or a gently changing random path.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Reversible</h3>
+          <p>Optionally return every moved window to its original position when input resumes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section safety" id="safety">
+      <div class="safety-copy">
+        <p class="eyebrow">Designed to be uneventful</p>
+        <h2>Your desktop,<br>still under control.</h2>
+        <p>
+          No admin privileges. No network access. No telemetry. Window Drift
+          skips minimized, invisible, maximized, fullscreen, system, and excluded windows.
+        </p>
+      </div>
+      <ul class="safety-list">
+        <li><span>01</span>Stops immediately on mouse or keyboard input</li>
+        <li><span>02</span>Never resizes, focuses, closes, or reorders windows</li>
+        <li><span>03</span>Handles windows disappearing without interruption</li>
+        <li><span>04</span>Open source and readable from top to bottom</li>
+      </ul>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">Make stillness move</p>
+      <h2>Let the windows wander.</h2>
+      <a class="button button-primary release-link" href="https://github.com/mehranmarxian/Window-Drift/releases/latest">
+        Download Window Drift
+      </a>
+    </section>
+
+    <section class="creator">
+      <img src="icon.png" alt="" width="72" height="72">
+      <p class="eyebrow">Created and developed by</p>
+      <h2>Mehran Ahmadi</h2>
+      <div class="creator-links">
+        <a href="https://www.mehran-ahmadi.com">www.mehran-ahmadi.com</a>
+        <a href="https://github.com/mehranmarxian">GitHub profile</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="wordmark" href="#top">WD</a>
+    <p>Window Drift &middot; v1.02 &middot; MIT licensed &middot; Mehran Ahmadi</p>
+    <a class="repo-link" href="https://github.com/mehranmarxian/Window-Drift">Source</a>
+  </footer>
+
+  <script src="demo.js"></script>
+</body>
+</html>

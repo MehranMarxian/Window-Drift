@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Window Drift icon</title>
+  <rect x="10" y="10" width="236" height="236" rx="54" fill="#111214" stroke="#4c4e55" stroke-width="10"/>
+  <rect x="52" y="50" width="130" height="96" rx="16" fill="#292b30" stroke="#898b92" stroke-width="10"/>
+  <path d="M68 76h98" stroke="#898b92" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="72" cy="75" r="6" fill="#c9ff5c"/>
+  <rect x="86" y="96" width="128" height="108" rx="18" fill="#17181b" stroke="#f0f0ed" stroke-width="11"/>
+  <path d="M103 126h94" stroke="#c9ff5c" stroke-width="10" stroke-linecap="round"/>
+  <path d="M111 158h70M111 178h48" stroke="#696b72" stroke-width="9" stroke-linecap="round"/>
+</svg>
